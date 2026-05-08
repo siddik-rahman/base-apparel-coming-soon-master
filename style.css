@@ -1,0 +1,176 @@
+ * {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Josefin Sans", sans-serif;
+}
+
+body {
+    background:#0f0f0f;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Card */
+.card {
+    display:flex;
+    flex-direction:row-reverse;
+    max-width:1100px;
+    width:100%;
+    background:#fff;
+    position:relative;
+}
+
+/* Hero*/
+.hero {
+    width:50%;
+}
+
+.hero img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+/* LEFT SIDE (logo + content ) */
+.logo {
+    position:absolute;
+    top:40px;
+    left:60px;
+}
+
+.logo img {
+    width:120px;
+}
+
+/* Content */
+.content {
+    width:50%;
+    padding:120px 80px;
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+/* Heading */
+.content h1 {
+    font-size:48px;
+    letter-spacing:12px;
+    font-weight:300;
+    text-transform:uppercase;
+    color:#413a3a;
+}
+
+.content h1 span {
+    color:hsl(0, 36%, 70%);
+    display:block;
+    margin-bottom:10px;
+}
+
+/* Text */
+.content p {
+    color:hsl(0, 36%, 70%);
+    line-height:1.7;
+    max-width:400px;
+}
+
+/* Form */
+form {
+    position:relative;
+    margin-top:10px;
+    max-width:400px;
+  
+}
+
+form input {
+    width:100%;
+    border-radius:30px;
+    border:1px solid hsl(0, 36%, 70%);
+    padding:15px 80px 15px 25px;
+    outline:none;
+}
+
+
+form input:hover {
+    border-color:hsl(0, 93%, 68%);
+}
+
+
+/* Button */
+button {
+    position:absolute;
+    right:0;
+    top:0;
+    border:none;
+    width:80px;
+    height:50px;
+    border-radius:30px;
+    background:linear-gradient(135deg, hsl(0, 80%, 86%), hsl(0, 74%, 74%));
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    padding:0;
+    cursor:pointer;
+    overflow:hidden;
+   
+}
+
+button:hover {
+    background:linear-gradient(135deg, hsl(0, 80%, 86%), hsl(0, 74%, 74%));
+    opacity:0.7;
+}
+
+/* ======== For Mobile ======== */
+
+@media (max-width:768px) {
+
+    body {
+         align-items:flex-start; 
+    }
+
+    .card {
+        flex-direction:column;
+        max-width:375px;
+    }
+
+    /* logo should be in normal flow */
+    .logo {
+        position:static;
+        padding:30px;
+    }
+
+    .hero {
+        width:100%;
+    }
+
+    .hero img {
+        height:auto;
+    }
+
+    .content {
+        width:100%;
+        padding:40px 30px;
+        text-align:center;
+        align-items:center;
+    }
+
+    .content h1 {
+        font-size:36px;
+        letter-spacing:8px;
+    }
+
+    .content p {
+        max-width:100%;
+    }
+
+    form {
+        width:100%;
+    }
+}
+ 
+.attribution {
+    display:none;
+}
